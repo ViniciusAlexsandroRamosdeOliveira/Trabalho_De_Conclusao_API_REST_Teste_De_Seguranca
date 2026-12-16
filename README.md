@@ -7,7 +7,8 @@ This RESTful API was developed between 2023 and 2024 to support my Capstone Proj
 The API currently provides endpoints for:
 - Welcome page
 - User/Client registration
-- Authentication (Login)
+- Authentication
+- Authorization
 - Viewing user profile
 - Updating user profile
 - Deleting user profile
