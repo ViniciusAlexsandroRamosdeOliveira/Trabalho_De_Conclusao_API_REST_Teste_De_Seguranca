@@ -20,6 +20,14 @@ Because I chose not to build a graphical user interface (GUI) for this API, **Po
 - **Hexagonal Architecture:** After evaluating the project scope and objectives, Hexagonal Architecture was chosen as the best fit to decouple core business logic from external frameworks, persistence, and delivery mechanisms.
 - **Security Assessment with OWASP ZAP:** Once the initial API was implemented, extensive security scans and tests were performed using **OWASP Zed Attack Proxy (ZAP)**. Each finding was analyzed and researched to apply appropriate mitigations, resulting in the hardened API present in this repository.
 
+## Tech Stack
+
+- **Language & Framework:** Java 17, Spring Boot 3.2.3, Spring Security, Spring Data JPA, Spring Validation
+- **Database:** PostgreSQL
+- **Security & Rate Limiting:** Auth0 `java-jwt`, Bucket4j
+- **Mapping, Boilerplate & Docs:** MapStruct, Lombok, Springdoc OpenAPI (`/v3/api-docs`)
+- **Build & Testing:** Maven (`mvnw` / `mvnw.cmd`), Spring Boot Test, OWASP ZAP, Postman
+
 ## Environment Variables
 
 Sensitive credentials and security secrets are externalized via environment variables rather than hardcoded in `application.properties`:
